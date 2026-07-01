@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins, sans-serif;
+}
+
+body {
+  background: #170615;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  width: 100%;
+  height: 100%;
+  background:
+  radial-gradient(circle at top left, #1D1115 0%, transparent 20%),
+  radial-gradient(circle at top right, #290F4F 0%, transparent 50%),
+    radial-gradient(circle at bottom left, #890E3A 0%, transparent 50%),
+    radial-gradient(circle at center right, #31111e 0%, transparent 20%),
+    #201118;
+  
+  position: relative;
+  overflow: hidden;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  margin-left: 60px;
+  height: 90px;
+  width: 90px;
+
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 20px;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+
+.menu {
+  margin-right: 60px;
+  color: white;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 120px;
+  
+}
+
+.left {
+  width: 40%;
+}
+
+.left img {
+  width: 350px;
+  height: 250px;
+  
+}
+
+.left p {
+  color: #ddd;
+  font-size: 15px;
+  margin-bottom: 30px;
+}
+
+.buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.play {
+  background: linear-gradient(to right, #ff2b76, #ff8f00);
+  color: white;
+  border: none;
+  padding: 14px 35px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.trailer {
+  background: transparent;
+  border: 1px solid #ff4b95;
+  color: white;
+  padding: 14px 35px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+
+.right{
+    width: 50%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.right img{
+    width: 400px;      /* Adjust as needed */
+    max-width: 100%;
+    height: auto;
+margin-right: 250px;
+    object-fit: contain;
+}
+.photos {
+  width: 65%;
+  margin: 50px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding: 25px;
+  border-radius: 25px;
+  background: #520f3e;
+  position: relative;
+  margin-top: 0px;
+}
+
+.card {
+  width: 320px;
+  height: 180px;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+ 
+}
+
+.social {
+  position: absolute;
+  right: 35px;
+  top: 45%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: #ff4081;
+  font-size: 20px;
+}
